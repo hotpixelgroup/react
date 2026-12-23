@@ -15,6 +15,6 @@
     "log-update": "^2.1.0",
     "prompt-promise": "^1.0.3",
     "request-promise-json": "^1.0.4",
-    "semver": "^5.4.1"
+    "semver": "^5.7.3"
   }
 }
